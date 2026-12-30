@@ -23,6 +23,8 @@ var SONGS={
 'let-the-fire-breathe':{t:'Let the Fire Breathe',d:'shaman',tags:['noise']},
 'under-glass':{t:'Under Glass',d:'singles',tags:['identity','noise']},
 'silver-spring-soul':{t:'Silver Spring (Soul Version)',d:'singles',tags:['identity','lift']},
+'you-are-enough':{t:'You Are Enough',d:'singles',tags:['identity','noise','lift']},
+'afraid-and-alive':{t:'Afraid and Alive',d:'singles',tags:['fear','love-again']},
 'plain-to-see':{t:'Plain to See',d:'singles',tags:['noise']},
 'broken-people':{t:'Broken People',d:'singles',tags:['breakup']},
 'dont-give-me-your-love':{t:"Don't Give Me Your Love",d:'singles',tags:['breakup']},
